@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manhauser Software</title>
+<meta name="description" content="Manhauser Software is Adam Smith and Jonathan Pierce. We're building NoviScreen, a screening tool for research teams and clinics.">
+<link rel="canonical" href="https://manhauser.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://manhauser.com/">
+<meta property="og:title" content="Manhauser Software">
+<meta property="og:description" content="Serious software from two regular people.">
+<meta property="og:image" content="https://manhauser.com/images/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="fonts/schibsted-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
+<script src="site.js" defer></script>
+</head>
+<body>
+
+<header class="bar" id="bar">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Manhauser Software, back to top">manh<span class="brand-a">a<svg aria-hidden="true" viewBox="0 0 12 7"><path d="M1 6l5-5 5 5"/></svg></span>user</a>
+    <nav aria-label="Main">
+      <a href="#projects">Projects</a>
+      <a href="#about">About us</a>
+      <a href="#story">Our story</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero" id="top" tabindex="-1">
+    <div class="wrap">
+      <div class="hero-words">
+        <h1>Serious software from two <s>serious</s> <ins>regular<svg aria-hidden="true" viewBox="0 0 12 7"><path d="M1 6l5-5 5 5"/></svg></ins> people.</h1>
+        <p class="lead">We're Adam and Jonathan. We've been writing code and playing games together for 13 years. These days we're building a screening tool for research teams and clinics.</p>
+        <div class="buttons">
+          <a class="button" href="#projects">See what we're building</a>
+          <a class="button button-plain" href="#contact">Get in touch</a>
+        </div>
+      </div>
+      <div class="hero-art" role="img" aria-label="A NoviScreen question about sleep, shown in the screener builder and on a phone">
+        <div class="mock mock-builder">
+          <div class="mock-top"><strong>Sleep check</strong><span>Question 1 of 4</span></div>
+          <p>How often did you have trouble falling asleep?</p>
+          <div class="mock-answer">Never <span>0 points</span></div>
+          <div class="mock-answer">Some nights <span>1 point</span></div>
+          <div class="mock-answer">Most nights <span>2 points</span></div>
+          <div class="mock-answer">Every night <span>3 points</span></div>
+        </div>
+        <div class="mock mock-phone">
+          <div class="mock-screen">
+            <p class="mock-title">Sleep check</p>
+            <p class="mock-question">How often did you have trouble falling asleep?</p>
+            <div class="mock-radio">Never</div>
+            <div class="mock-radio picked">Some nights</div>
+            <div class="mock-radio">Most nights</div>
+            <div class="mock-radio">Every night</div>
+            <div class="mock-next">Next</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- To add a project, copy this section, give it its own id, and put it below this one. -->
+  <section class="project wrap" id="projects" tabindex="-1">
+    <div class="project-words">
+      <p class="status">Now building</p>
+      <h2>NoviScreen</h2>
+      <p class="lead">It's a simpler way to do mental health and substance use screening. Build your own screeners, decide how they're scored, send them out and see the results. You don't need a developer, and we say that as developers.</p>
+      <p class="quiet">In development now.</p>
+      <a class="button" href="#contact">Ask us about NoviScreen</a>
+    </div>
+    <div class="project-picture" role="img" aria-label="A sample NoviScreen report: a sleep check score of 3 out of 12, rated low, with scores falling from January to May">
+      <div class="mock report">
+        <div class="mock-top"><strong>Sleep check</strong><span>NoviScreen report, sample data</span></div>
+        <div class="report-score"><b>3</b><span>of 12</span><em>Low</em></div>
+        <svg viewBox="0 0 480 180">
+          <path class="grid" d="M20 30h440M20 70h440M20 110h440M20 150h440"/>
+          <polyline points="40,46 140,66 240,60 340,98 440,126"/>
+          <circle cx="40" cy="46" r="4.5"/><circle cx="140" cy="66" r="4.5"/><circle cx="240" cy="60" r="4.5"/><circle cx="340" cy="98" r="4.5"/><circle cx="440" cy="126" r="4.5"/>
+          <text x="40" y="172">Jan</text><text x="140" y="172">Feb</text><text x="240" y="172">Mar</text><text x="340" y="172">Apr</text><text x="440" y="172">May</text>
+        </svg>
+        <div class="report-row">Trouble falling asleep <span>Some nights</span></div>
+        <div class="report-row">Waking in the night <span>Never</span></div>
+        <div class="report-row">Tired during the day <span>Most nights</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="about wrap" id="about" tabindex="-1">
+    <div class="about-intro">
+      <h2>Thirteen years of code and co-op</h2>
+      <p>We met at work in 2013 and hit it off right away. We've spent countless hours since then pair programming by day and gaming by night. We both like clean code, good tools and doing things right the first time. Or at least the second.</p>
+    </div>
+
+    <article class="box person">
+      <img src="images/adam.jpg" width="768" height="1024" loading="lazy" alt="Adam in sunglasses and a black T-shirt, waving up at the camera">
+      <div class="person-words">
+        <div>
+          <h3>Adam <span class="orange">Smith</span></h3>
+          <p class="gamertag">Gamertag: <span class="tag">stud<b class="teal">houser</b></span></p>
+        </div>
+        <p>I got my start as a programmer in the U.S. Air Force, working on software for AWACS radar planes. I finished my computer science degree in 2013, joined Chestnut Health Systems that summer, and met Jonathan.</p>
+        <p>I've been building health software ever since, from the database to the screens people use. One was a recovery support app with live chat between people in recovery and clinical staff. The one that's stuck with me most is <span class="nowrap">e-Connect</span>, which screens young people in the juvenile justice system for suicide risk and alerts staff when someone needs help.</p>
+        <dl>
+          <div><dt class="deep-teal">At work</dt><dd>Software architecture, database design, back-end systems, and building new things from the ground up</dd></div>
+          <div><dt class="orange">Away from work</dt><dd>Fly fishing with my boys, guitar, trying new foods, and hanging out with my wife and kids. I'm also getting pretty picky about coffee.</dd></div>
+        </dl>
+      </div>
+    </article>
+
+    <article class="box person">
+      <img class="black-and-white" src="images/jonathan.jpg" width="768" height="1024" loading="lazy" alt="Jonathan skydiving, grinning at the camera with farmland far below">
+      <div class="person-words">
+        <div>
+          <h3>Jonathan <span class="teal">Pierce</span></h3>
+          <p class="gamertag">Gamertag: <span class="tag">r<b class="orange">man</b>jr</span></p>
+        </div>
+        <p>I came to software from the factory floor. I started out running CNC machines, moved up to managing process control, and ended up writing the software.</p>
+        <p>I joined Chestnut in 2012 and spent a lot of my time on GAIN ABS, its assessment system. I rebuilt the exports so they ran many times faster, worked on the reporting with Adam, and led and mentored other developers. Give me something old and slow and I'm happy. That goes for code and cars.</p>
+        <dl>
+          <div><dt class="deep-teal">At work</dt><dd>Databases, performance, reporting and exports, and bringing older systems up to date</dd></div>
+          <div><dt class="orange">Away from work</dt><dd>Old cars, drums, a good whiskey, and hanging out with my wife and kids.</dd></div>
+        </dl>
+      </div>
+    </article>
+
+    <!-- To add a game, add a line. The colors take turns on their own. -->
+    <div class="box play">
+      <h3>What we play</h3>
+      <p>Most of our catching up happens in a game. These are some favorites, and the list keeps growing.</p>
+      <ul>
+        <li>GTA V and VI</li>
+        <li>Red Dead Redemption 2</li>
+        <li>Rocket League</li>
+        <li>Terraria</li>
+        <li>Diablo IV</li>
+        <li>Gran Turismo</li>
+        <li>Balatro</li>
+        <li>Stardew Valley</li>
+        <li>Call of Duty: Warzone</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="story wrap" id="story" tabindex="-1">
+    <div class="story-words">
+      <h2>How we got here</h2>
+      <p>At Chestnut's GAIN Coordinating Center, we built and maintained tools for behavioral health research and care, including <span class="nowrap">e-Connect</span>, GAIN ABS, EBTx, Session Tracker and Screen4Success.</p>
+      <p>Every new grant needed the same things: screeners, reports, exports. We'd build them, then build them again, and spend half the time talking about how we'd do it if we could start over.</p>
+      <p>In 2026 the federal grants that funded our work were cut, and our jobs went with them. Not how we'd have planned it, but it was our chance to start over. So we did, from scratch, with everything we'd learned.</p>
+    </div>
+    <div class="box name-story">
+      <h3>About the name</h3>
+      <div class="name-sum" role="img" aria-label="rmanjr plus studhouser makes manhauser">
+        <div class="tag">r<b class="orange">man</b>jr</div>
+        <div class="tag">stud<b class="teal">houser</b></div>
+        <div class="brand">manh<span class="brand-a">a<svg viewBox="0 0 12 7"><path d="M1 6l5-5 5 5"/></svg></span>user</div>
+      </div>
+      <p>Jonathan plays as rmanjr and Adam plays as studhouser. Mash the two together, fix the spelling, and there you go.</p>
+    </div>
+  </section>
+
+</main>
+
+<div class="closing">
+  <section class="contact" id="contact" tabindex="-1">
+    <div class="wrap">
+      <h2>Email us.</h2>
+      <p class="lead">Want a look at NoviScreen? Got a related project in mind? Just want to talk about Balatro? Drop us a line.</p>
+      <a class="button button-white" href="mailto:hello@manhauser.com">hello@manhauser.com</a>
+    </div>
+  </section>
+
+  <footer class="wrap">
+    <span class="brand">manh<span class="brand-a">a<svg aria-hidden="true" viewBox="0 0 12 7"><path d="M1 6l5-5 5 5"/></svg></span>user</span>
+    <small>© 2026 MANHAUSER SOFTWARE LLC</small>
+  </footer>
+</div>
+
+</body>
+</html>
