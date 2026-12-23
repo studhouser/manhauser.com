@@ -155,13 +155,42 @@ footer small { font-size: 14px; color: #c3d6d3; }
 @media (max-width: 1010px) {
   .hero-art::before { left: -30%; width: 180vw; top: 6%; bottom: -10%; border-radius: 50% 50% 0 0 / 22% 22% 0 0; }
 }
-/* The smallest phones: one-line menu, and just the phone picture */
-@media (max-width: 359px) {
-  nav { gap: 10px; }
-  nav a { font-size: 15px; white-space: nowrap; }
+/* Phones */
+@media (max-width: 640px) {
+  .bar .wrap { padding-block: 8px 0; }
+  .bar nav { width: 100%; justify-content: space-between; gap: 8px; }
+  .bar nav a { white-space: nowrap; }
+
+  .hero-words { padding: 40px 0 32px; gap: 22px; }
+  .lead { font-size: 18px; }
+  .buttons { width: 100%; }
+  .button { width: 100%; text-align: center; }
+
+  /* One phone picture reads better here than two overlapping ones */
   .mock-builder { display: none; }
-  .hero-art { justify-content: center; }
-  .mock-phone { margin-top: 0; }
+  .hero-art { justify-content: center; padding: 48px 0 40px; }
+  .mock-phone { flex-basis: 240px; margin-top: 0; }
+
+  .project { padding-block: 64px; gap: 36px; }
+  .report { padding: 20px; }
+  .report text { font-size: 20px; }
+  .report polyline { stroke-width: 4; }
+
+  .about { padding-block: 48px 40px; gap: 20px; }
+  .about-intro { margin-bottom: 4px; }
+  .box { padding: 20px; }
+  .person { gap: 22px; }
+  .person img { flex-basis: 100%; max-width: none; border-radius: 12px; }
+  .person-words { flex-basis: 100%; }
+  .play ul { gap: 8px; }
+  .play li { padding: 4px 13px; font-size: 15px; }
+
+  .story { padding-block: 48px 64px; gap: 32px; }
+  .story-words, .name-story { flex-basis: 100%; }
+  .contact .wrap { padding-block: 64px 48px; }
+}
+@media (max-width: 359px) {
+  .bar nav a { font-size: 15px; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
